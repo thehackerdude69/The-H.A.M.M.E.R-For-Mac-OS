@@ -1,0 +1,29 @@
+HAMMER 1.0 — macOS 13 or later
+
+1. Move HAMMER.app to Applications and open it.
+2. If macOS warns about an unidentified developer, review the warning before choosing whether to open it. This build is ad hoc signed and has not been notarized by Apple.
+3. In HAMMER Settings, select Enable Access to grant Accessibility access in macOS System Settings. Global keyword detection needs this permission. Return to HAMMER after granting it.
+4. The default keyword is hammer. Type it in any capitalization to bring up HAMMER. Change it in Settings. Secure input fields and some apps may prevent global detection.
+5. Select Start or press F. HAMMER asks permission before requesting that other regular apps quit. Save your work first. The Finder and macOS system services remain available.
+
+HAMMER stays in the menu bar when its window is closed. On its first launch from Applications it attempts to register as a login item. Check the Launch HAMMER at login switch in Settings if registration fails or macOS requests approval. Quit HAMMER from its menu-bar menu to stop it.
+
+Session tools
+A  Restart Mac — asks for confirmation, then requests a macOS restart.
+B  Toggle Wi-Fi — changes Wi-Fi power after confirmation. Ethernet and other connections may remain active.
+C  Examine in Finder — opens your home folder in Finder.
+D  Sign Out — offers macOS logout or Apple Account settings. Browser history and cookies must be managed in each browser.
+E  Terminal — opens Terminal.
+F  Open Settings — opens System Settings.
+
+Opening Finder, Terminal or System Settings leaves the focused session so you can use the selected app. HAMMER remains available as a window or menu-bar item. Start Session returns to focused mode.
+
+The red X closes the window after confirmation. Esc also offers to close a focused session. HAMMER requests normal app termination and hides other newly launched regular apps during a focused session. macOS can still launch system processes and apps, and HAMMER cannot guarantee isolation.
+
+HAMMER is a system-tools interface. It does not scan for malware or remove infections. Use trusted security tools and keep macOS updated for malware protection.
+
+Privacy
+Keyword matching uses a short in-memory buffer. HAMMER does not write typed text to disk or send it anywhere. It ignores modifier-key shortcuts. Disable keyword detection in Settings or quit HAMMER to stop monitoring.
+
+Credits
+Campcooking13
